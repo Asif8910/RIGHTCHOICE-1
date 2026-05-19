@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIGHT CHOICE — Modern Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <nav>
+    
+<a href="#" class="nav-logo">
+  <img src="logo.png" alt="RIGHT CHOICE Logo" class="logo-img">
+  RIGHT <span>CHOICE</span>
+</a>
+
+    <ul class="nav-links">
+      <li><a href="#new">New In</a></li>
+      <li><a href="#categories">Women</a></li>
+      <li><a href="#categories">Men</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#sale">Sale</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon" onclick="toggleSearch()" aria-label="Search" title="Search">🔍</button>
+      <button class="nav-icon" aria-label="Wishlist" title="Wishlist">♡</button>
+      <button class="nav-icon" onclick="openCart()" aria-label="Cart" title="Cart">
+        🛍
+        <span class="cart-badge" id="cart-badge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-links">
+    <li><a href="#new" onclick="toggleMenu()">New In</a></li>
+    <li><a href="#categories" onclick="toggleMenu()">Women</a></li>
+    <li><a href="#categories" onclick="toggleMenu()">Men</a></li>
+    <li><a href="#lookbook" onclick="toggleMenu()">Lookbook</a></li>
+    <li><a href="#sale" onclick="toggleMenu()">Sale</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Summer Collection 2025</div>
+    <h1 class="hero-title">Dress for<br>your <em>finest</em><br>moments.</h1>
+    <p class="hero-desc">Curated fashion that merges timeless elegance with contemporary design. Discover pieces crafted for those who refuse to compromise.</p>
+    <div class="hero-btns">
+      <a href="#new" class="btn-primary">Shop Collection <span>→</span></a>
+      <a href="#lookbook" class="btn-outline">View Lookbook</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">2,400+</div>
+        <div class="hero-stat-label">Styles</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">180+</div>
+        <div class="hero-stat-label">Brands</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">98%</div>
+        <div class="hero-stat-label">Satisfaction</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80" alt="Fashion hero">
+    <div class="hero-overlay">
+      <div class="hero-overlay-label">Featured</div>
+      <div class="hero-overlay-text">Lumière Draped Silk Dress</div>
+      <div class="hero-overlay-price">₹ 8,499</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Free Shipping Over ₹2,999</span>
+    <span>New Summer Arrivals</span>
+    <span>Easy 30-Day Returns</span>
+    <span>Members Get 15% Off</span>
+    <span>Sustainable Fabrics</span>
+    <span>Exclusive Designer Drops</span>
+    <span>Free Shipping Over ₹2,999</span>
+    <span>New Summer Arrivals</span>
+    <span>Easy 30-Day Returns</span>
+    <span>Members Get 15% Off</span>
+    <span>Sustainable Fabrics</span>
+    <span>Exclusive Designer Drops</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div id="categories" class="section">
+  <div class="section-header reveal">
+    <h2 class="section-title">Shop by <em>Category</em></h2>
+    <a href="#" class="section-link">All Categories</a>
+  </div>
+  <div class="cat-grid reveal">
+    <div class="cat-card">
+      <img class="cat-img" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=900&q=80" alt="Women's collection">
+      <div class="cat-overlay"></div>
+      <div class="cat-info">
+        <div class="cat-name">Women</div>
+        <div class="cat-count">840 Styles</div>
+        <a href="#" class="cat-btn">Shop Now →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img class="cat-img" src="https://images.unsplash.com/photo-1617196035183-421b4040d20d?w=600&q=80" alt="Men's collection">
+      <div class="cat-overlay"></div>
+      <div class="cat-info">
+        <div class="cat-name">Men</div>
+        <div class="cat-count">620 Styles</div>
+        <a href="#" class="cat-btn">Shop Now →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img class="cat-img" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80" alt="Accessories">
+      <div class="cat-overlay"></div>
+      <div class="cat-info">
+        <div class="cat-name">Accessories</div>
+        <div class="cat-count">340 Items</div>
+        <a href="#" class="cat-btn">Shop Now →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img class="cat-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Footwear">
+      <div class="cat-overlay"></div>
+      <div class="cat-info">
+        <div class="cat-name">Footwear</div>
+        <div class="cat-count">220 Pairs</div>
+        <a href="#" class="cat-btn">Shop Now →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NEW ARRIVALS -->
+<div id="new" class="section" style="padding-top:0;">
+  <div class="section-header reveal">
+    <h2 class="section-title">New <em>Arrivals</em></h2>
+    <a href="#" class="section-link">View All</a>
+  </div>
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" onclick="filterProducts(this,'all')">All</button>
+    <button class="filter-btn" onclick="filterProducts(this,'women')">Women</button>
+    <button class="filter-btn" onclick="filterProducts(this,'men')">Men</button>
+    <button class="filter-btn" onclick="filterProducts(this,'accessories')">Accessories</button>
+    <div class="filter-sep"></div>
+    <select class="sort-select">
+      <option>Sort: Featured</option>
+      <option>Price: Low to High</option>
+      <option>Price: High to Low</option>
+      <option>Newest First</option>
+      <option>Best Selling</option>
+    </select>
+  </div>
+  <div class="products-grid" id="products-grid">
+    <!-- JS rendered -->
+  </div>
+</div>
+
+<!-- SALE BANNER -->
+<div id="sale" class="banner-full">
+  <h2 class="banner-title">End of Season<br><em>Sale</em></h2>
+  <p class="banner-sub">Up to 50% off on selected styles. Limited time only — don't miss out.</p>
+  <div class="banner-timer" id="timer">
+    <div class="timer-block"><div class="timer-num" id="t-days">02</div><div class="timer-label">Days</div></div>
+    <div class="timer-sep">:</div>
+    <div class="timer-block"><div class="timer-num" id="t-hours">14</div><div class="timer-label">Hours</div></div>
+    <div class="timer-sep">:</div>
+    <div class="timer-block"><div class="timer-num" id="t-mins">37</div><div class="timer-label">Minutes</div></div>
+    <div class="timer-sep">:</div>
+    <div class="timer-block"><div class="timer-num" id="t-secs">00</div><div class="timer-label">Seconds</div></div>
+  </div>
+  <a href="#" class="btn-primary" style="font-size:13px;padding:17px 48px;">Shop the Sale</a>
+</div>
+
+<!-- LOOKBOOK -->
+<div id="lookbook" class="section">
+  <div class="section-header reveal">
+    <h2 class="section-title">This Season's <em>Lookbook</em></h2>
+    <a href="#" class="section-link">See Full Lookbook</a>
+  </div>
+  <div class="lookbook-grid reveal">
+    <div class="look-card">
+      <img class="look-img" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=80" alt="Look 1" style="min-height:560px;">
+      <div class="look-overlay"><a href="#" class="look-shop">Shop This Look</a></div>
+    </div>
+    <div class="look-card">
+      <img class="look-img" src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&q=80" alt="Look 2">
+      <div class="look-overlay"><a href="#" class="look-shop">Shop This Look</a></div>
+    </div>
+    <div class="look-card">
+      <img class="look-img" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80" alt="Look 3">
+      <div class="look-overlay"><a href="#" class="look-shop">Shop This Look</a></div>
+    </div>
+    <div class="look-card">
+      <img class="look-img" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80" alt="Look 4">
+      <div class="look-overlay"><a href="#" class="look-shop">Shop This Look</a></div>
+    </div>
+    <div class="look-card">
+      <img class="look-img" src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&q=80" alt="Look 5">
+      <div class="look-overlay"><a href="#" class="look-shop">Shop This Look</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- BRANDS -->
+<div class="brands-section">
+  <div class="brands-inner">
+    <div class="brands-label">Trusted Brands We Carry</div>
+    <div class="brands-row">
+      <div class="brand-name">ZARA</div>
+      <div class="brand-name">H&M</div>
+      <div class="brand-name">MANGO</div>
+      <div class="brand-name">COS</div>
+      <div class="brand-name">ARKET</div>
+      <div class="brand-name">UNIQLO</div>
+      <div class="brand-name">WEEKDAY</div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="section-header reveal">
+      <h2 class="section-title">What Our <em>Customers</em> Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The quality of the fabrics is absolutely exceptional. I ordered the silk midi dress and it exceeded every expectation. Will be a loyal customer for life."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">P</div>
+          <div>
+            <div class="testimonial-name">Priya Sharma</div>
+            <div class="testimonial-meta">Verified Buyer · Mumbai</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Incredibly fast delivery and the packaging is so elegant. Makes gifting effortless. The linen blazer I ordered fits perfectly and looks even better in person."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div>
+            <div class="testimonial-name">Rahul Mehta</div>
+            <div class="testimonial-meta">Verified Buyer · Delhi</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"RIGHT CHOICE has completely changed my wardrobe. The curation is immaculate — every piece feels considered and crafted. The return process is also seamless."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Anika Reddy</div>
+            <div class="testimonial-meta">Verified Buyer · Bangalore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="section" style="padding-top:80px;padding-bottom:80px;">
+  <div class="features-row reveal">
+    <div class="feature-item">
+      <div class="feature-icon">🚚</div>
+      <div class="feature-name">Free Shipping</div>
+      <div class="feature-desc">On orders over ₹2,999. Express options available at checkout.</div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">↩</div>
+      <div class="feature-name">30-Day Returns</div>
+      <div class="feature-desc">Easy hassle-free returns. No questions asked.</div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">🔒</div>
+      <div class="feature-name">Secure Payments</div>
+      <div class="feature-desc">UPI, cards, net banking — all protected by 256-bit encryption.</div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-icon">💬</div>
+      <div class="feature-name">24/7 Support</div>
+      <div class="feature-desc">Our style consultants are here to help round the clock.</div>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<div class="newsletter-section">
+  <div class="newsletter-inner reveal">
+    <div class="newsletter-tag">Join the Inner Circle</div>
+    <h2 class="newsletter-title">Stay Ahead of the Trend</h2>
+    <p class="newsletter-sub">Subscribe for early access to new drops, exclusive member pricing, and style inspiration straight to your inbox.</p>
+    <div class="newsletter-form">
+      <input class="newsletter-input" type="email" placeholder="Enter your email address" id="email-input">
+      <button class="newsletter-btn" onclick="subscribeEmail()">Subscribe</button>
+    </div>
+    <div class="newsletter-note">By subscribing you agree to our Privacy Policy. Unsubscribe anytime.</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">RIGHT <span>CHOICE</span></div>
+        <p class="footer-tagline">"Fashion is the armour to survive the reality of everyday life."</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" title="Instagram">IG</a>
+          <a href="#" class="social-btn" title="Pinterest">PI</a>
+          <a href="#" class="social-btn" title="Twitter">TW</a>
+          <a href="#" class="social-btn" title="Facebook">FB</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Shop</div>
+        <ul class="footer-links">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Footwear</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Help</div>
+        <ul class="footer-links">
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Track My Order</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Store Locator</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 RIGHT CHOICE Fashion Pvt. Ltd. All rights reserved.</div>
+      <div class="payment-icons">
+        <div class="pay-icon">UPI</div>
+        <div class="pay-icon">VISA</div>
+        <div class="pay-icon">MC</div>
+        <div class="pay-icon">AMEX</div>
+        <div class="pay-icon">COD</div>
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">Your Bag</div>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty">
+      <div class="cart-empty-icon">🛍</div>
+      <div class="cart-empty-text">Your bag is empty</div>
+      <div class="cart-empty-sub">Add items to get started</div>
+    </div>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none;">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Subtotal</span>
+      <span class="cart-subtotal-value" id="cart-total">₹0</span>
+    </div>
+    <div class="cart-subtotal" style="margin-top:4px;">
+      <span class="cart-subtotal-label" style="font-size:11px;">Shipping</span>
+      <span style="font-size:12px;color:#27AE60;font-weight:500;">Free</span>
+    </div>
+    <p class="cart-note">🔒 Secure checkout · Easy 30-day returns</p>
+    <button class="checkout-btn" onclick="showToast('Order placed! Thank you for shopping with RIGHT CHOICE ✨')">Proceed to Checkout</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+const products = [
+  { id:1, brand:'Studio Lumière', name:'Draped Silk Midi Dress', price:8499, orig:null, badge:'new', category:'women', img:'https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500&q=70', colors:['#2C2C2A','#B8860B','#C8C0B4'], rating:4.8, reviews:124 },
+  { id:2, brand:'Maison Vère', name:'Relaxed Linen Blazer', price:6299, orig:8999, badge:'sale', category:'men', img:'https://images.unsplash.com/photo-1617196034183-421b4040d20d?w=500&q=70', colors:['#F5F0E8','#6B6560','#1A1A1A'], rating:4.6, reviews:87 },
+  { id:3, brand:'Atelier Nine', name:'Wide-Leg Trousers', price:4199, orig:null, badge:'bestseller', category:'women', img:'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500&q=70', colors:['#1A1A1A','#C8C0B4','#B8860B'], rating:4.9, reviews:203 },
+  { id:4, brand:'Nord Label', name:'Structured Cotton Shirt', price:3499, orig:null, badge:'new', category:'men', img:'https://images.unsplash.com/photo-1602810316693-3667c854239a?w=500&q=70', colors:['#FAF8F4','#6B6560','#B8860B'], rating:4.7, reviews:56 },
+  { id:5, brand:'Studio Lumière', name:'Knit Cardigan Coat', price:9299, orig:12999, badge:'sale', category:'women', img:'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&q=70', colors:['#C8C0B4','#1A1A1A','#B8860B'], rating:4.5, reviews:92 },
+  { id:6, brand:'Formes Paris', name:'Leather Crossbody Bag', price:5499, orig:null, badge:'new', category:'accessories', img:'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&q=70', colors:['#B8860B','#1A1A1A','#6B6560'], rating:4.8, reviews:174 },
+  { id:7, brand:'Maison Vère', name:'Tailored Suit Trouser', price:5799, orig:7499, badge:'sale', category:'men', img:'https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=500&q=70', colors:['#1A1A1A','#6B6560','#C8C0B4'], rating:4.6, reviews:63 },
+  { id:8, brand:'Atelier Nine', name:'Slip Satin Cami Top', price:2899, orig:null, badge:'new', category:'women', img:'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=500&q=70', colors:['#FAF8F4','#B8860B','#C8C0B4'], rating:4.7, reviews:138 },
+];
+
+let cart = [];
+let currentFilter = 'all';
+let likedItems = new Set();
+
+function renderProducts(filter='all') {
+  const grid = document.getElementById('products-grid');
+  const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+  grid.innerHTML = filtered.map(p => {
+    const stars = '★'.repeat(Math.floor(p.rating)) + (p.rating % 1 >= 0.5 ? '½' : '');
+    const isLiked = likedItems.has(p.id);
+    return `
+    <div class="product-card" data-id="${p.id}">
+      <div class="product-img-wrap">
+        <img class="product-img" src="${p.img}" alt="${p.name}" loading="lazy">
+        ${p.badge ? `<div class="product-badge badge-${p.badge}">${p.badge==='bestseller'?'Best Seller':p.badge==='new'?'New In':'Sale'}</div>` : ''}
+        <div class="product-actions">
+          <button class="product-action-btn ${isLiked?'liked':''}" onclick="toggleLike(${p.id},this)" title="Wishlist">♡</button>
+          <button class="product-action-btn" onclick="showToast('Quick view coming soon!')" title="Quick View">👁</button>
+        </div>
+        <button class="add-to-cart-btn" onclick="addToCart(${p.id})">Add to Bag</button>
+      </div>
+      <div class="product-brand">${p.brand}</div>
+      <div class="product-name">${p.name}</div>
+      <div class="product-pricing">
+        <span class="price-current">₹ ${p.price.toLocaleString('en-IN')}</span>
+        ${p.orig ? `<span class="price-original">₹ ${p.orig.toLocaleString('en-IN')}</span><span class="price-save">${Math.round((1-p.price/p.orig)*100)}% off</span>` : ''}
+      </div>
+      <div class="product-colors">
+        ${p.colors.map((c,i)=>`<div class="color-dot ${i===0?'active':''}" style="background:${c}" onclick="setColor(this)"></div>`).join('')}
+      </div>
+      <div class="product-rating">
+        <span class="stars">${'★'.repeat(Math.floor(p.rating))}</span>
+        <span class="rating-count">${p.rating} (${p.reviews})</span>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function filterProducts(btn, filter) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  currentFilter = filter;
+  renderProducts(filter);
+}
+
+function setColor(el) {
+  const siblings = el.parentElement.querySelectorAll('.color-dot');
+  siblings.forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function toggleLike(id, btn) {
+  if(likedItems.has(id)) { likedItems.delete(id); btn.classList.remove('liked'); btn.innerHTML='♡'; showToast('Removed from wishlist'); }
+  else { likedItems.add(id); btn.classList.add('liked'); btn.innerHTML='♥'; showToast('Added to wishlist ♡'); }
+}
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+  const existing = cart.find(c => c.id === id);
+  if(existing) existing.qty++;
+  else cart.push({...product, qty:1});
+  updateCartBadge();
+  renderCart();
+  showToast(`${product.name} added to bag ✓`);
+}
+
+function updateCartBadge() {
+  const total = cart.reduce((s,c)=>s+c.qty,0);
+  document.getElementById('cart-badge').textContent = total;
+}
+
+function renderCart() {
+  const container = document.getElementById('cart-items');
+  const footer = document.getElementById('cart-footer');
+  if(cart.length === 0) {
+    container.innerHTML = `<div class="cart-empty"><div class="cart-empty-icon">🛍</div><div class="cart-empty-text">Your bag is empty</div><div class="cart-empty-sub">Add items to get started</div></div>`;
+    footer.style.display = 'none'; return;
+  }
+  footer.style.display = 'block';
+  container.innerHTML = cart.map(item => `
+    <div class="cart-item">
+      <img class="cart-item-img" src="${item.img}" alt="${item.name}">
+      <div class="cart-item-info">
+        <div class="cart-item-brand">${item.brand}</div>
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-meta">Size: M · Color: Default</div>
+        <div class="cart-item-qty">
+          <button class="qty-btn" onclick="changeQty(${item.id},-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${item.id},1)">+</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;">
+        <button class="cart-item-remove" onclick="removeFromCart(${item.id})">✕</button>
+        <span class="cart-item-price">₹ ${(item.price * item.qty).toLocaleString('en-IN')}</span>
+      </div>
+    </div>`).join('');
+  const total = cart.reduce((s,c)=>s+c.price*c.qty,0);
+  document.getElementById('cart-total').textContent = '₹ ' + total.toLocaleString('en-IN');
+}
+
+function changeQty(id, delta) {
+  const item = cart.find(c => c.id === id);
+  if(!item) return;
+  item.qty += delta;
+  if(item.qty <= 0) cart = cart.filter(c => c.id !== id);
+  updateCartBadge(); renderCart();
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(c => c.id !== id);
+  updateCartBadge(); renderCart();
+}
+
+function openCart() {
+  document.getElementById('cart-sidebar').classList.add('open');
+  document.getElementById('cart-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCart() {
+  document.getElementById('cart-sidebar').classList.remove('open');
+  document.getElementById('cart-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function toggleMenu() {
+  const menu = document.getElementById('mobile-menu');
+  menu.classList.toggle('open');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 3000);
+}
+
+function subscribeEmail() {
+  const input = document.getElementById('email-input');
+  if(input.value && input.value.includes('@')) {
+    showToast('Welcome! You\'re now part of the RIGHT CHOICE circle ✨');
+    input.value = '';
+  } else { showToast('Please enter a valid email address.'); }
+}
+
+// Countdown timer
+function startTimer() {
+  let end = new Date(); end.setDate(end.getDate()+2); end.setHours(end.getHours()+14);
+  end.setMinutes(end.getMinutes()+37);
+  function tick() {
+    const now = new Date(); const diff = end - now;
+    if(diff <= 0) return;
+    const d = Math.floor(diff/86400000);
+    const h = Math.floor((diff%86400000)/3600000);
+    const m = Math.floor((diff%3600000)/60000);
+    const s = Math.floor((diff%60000)/1000);
+    document.getElementById('t-days').textContent = String(d).padStart(2,'0');
+    document.getElementById('t-hours').textContent = String(h).padStart(2,'0');
+    document.getElementById('t-mins').textContent = String(m).padStart(2,'0');
+    document.getElementById('t-secs').textContent = String(s).padStart(2,'0');
+  }
+  tick(); setInterval(tick, 1000);
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Header scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('main-header').classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Init
+renderProducts();
+startTimer();
+
+// Staggered reveal for product cards
+const prodObserver = new IntersectionObserver((entries) => {
+  entries.forEach((e,i) => {
+    if(e.isIntersecting) {
+      setTimeout(()=>{e.target.style.opacity='1';e.target.style.transform='none';}, i*60);
+      prodObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.05 });
+
+setTimeout(()=>{
+  document.querySelectorAll('.product-card').forEach(card => {
+    card.style.opacity='0'; card.style.transform='translateY(20px)';
+    card.style.transition='opacity 0.5s ease, transform 0.5s ease';
+    prodObserver.observe(card);
+  });
+}, 100);
+</script>
+</body>
+</html>
